@@ -1,0 +1,1 @@
+cd /Users/danilavier/Documents/IT/davial-agency && python3 -m http.server 8010 > /dev/null 2>&1 &
